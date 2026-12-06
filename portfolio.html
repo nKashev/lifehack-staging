@@ -1,0 +1,130 @@
+---
+---
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+
+	// DEFAULT consent
+	gtag('consent', 'default', {
+  	'ad_storage': 'denied',
+  	'ad_user_data': 'denied',
+  	'ad_personalization': 'denied',
+  	'analytics_storage': 'denied',
+  	'wait_for_update': 500
+	});
+	</script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-BQDQRJ6VB4"></script>
+	<script>
+  		window.dataLayer = window.dataLayer || [];
+  		function gtag(){dataLayer.push(arguments);}
+  		gtag('js', new Date());
+
+  		gtag('config', 'G-BQDQRJ6VB4');
+	</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио на LifeHack Software - наши успешни проекти и решения.">
+    <title>Портфолио - LifeHack Software</title>
+    
+    <link rel="canonical" href="https://lifehacksoftware.com/portfolio/" />
+    <link rel="alternate" hreflang="bg" href="https://lifehacksoftware.com/portfolio/" />
+    <link rel="alternate" hreflang="en" href="https://lifehacksoftware.com/en/portfolio/" />
+    
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+
+    <script src="/assets/js/nav.js" defer></script>
+    <script src="/assets/js/chat.js" defer></script>
+    <script src="/assets/js/main.js" defer></script>
+    <script src="/assets/js/footer.js" defer></script>
+</head>
+<body>
+		{% include nav.html %}
+    <header class="page-header">
+        <div class="container">
+            <h1>Нашите проекти</h1>
+            <p>Разгледайте някои от успешните ни проекти</p>
+        </div>
+    </header>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">Проект 1</div>
+                    <div class="portfolio-content">
+                        <h3>E-commerce платформа</h3>
+                        <p>Мащабируема онлайн платформа за електронна търговия с интеграция на плащания и логистика.</p>
+                        <p><strong>Технологии:</strong> React, Node.js, MongoDB</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">Проект 2</div>
+                    <div class="portfolio-content">
+                        <h3>Корпоративна CRM система</h3>
+                        <p>Пълноценна CRM система за управление на клиенти и продажби с автоматизация на процесите.</p>
+                        <p><strong>Технологии:</strong> Python, FastAPI, PostgreSQL</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">Проект 3</div>
+                    <div class="portfolio-content">
+                        <h3>Мобилно приложение за фитнес</h3>
+                        <p>Персонализирано мобилно приложение за тренировки с AI-базирани препоръки.</p>
+                        <p><strong>Технологии:</strong> React Native, Firebase</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">Проект 4</div>
+                    <div class="portfolio-content">
+                        <h3>SaaS платформа за маркетинг</h3>
+                        <p>Облачна платформа за автоматизация на имейл маркетинг кампании и аналитика.</p>
+                        <p><strong>Технологии:</strong> Vue.js, Django, Redis</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">Проект 5</div>
+                    <div class="portfolio-content">
+                        <h3>Платформа за онлайн обучение</h3>
+                        <p>Интерактивна платформа за онлайн курсове с видео стрийминг и тестове.</p>
+                        <p><strong>Технологии:</strong> Angular, .NET Core, SQL Server</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">Проект 6</div>
+                    <div class="portfolio-content">
+                        <h3>Блокчейн приложение</h3>
+                        <p>Decentralized приложение за управление на цифрови активи с смарт контракти.</p>
+                        <p><strong>Технологии:</strong> Solidity, Web3.js, Ethereum</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- <div class="content-wrapper" style="margin-top: 3rem;">
+                <h2>Повече проекти скоро</h2>
+                <p>Работим на разнообразни проекти за клиенти от различни индустрии. Скоро ще добавим повече case studies и детайли за нашите успешни проекти.</p>
+            </div> -->
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Имате идея за проект?</h2>
+                <p>Нека я направим реалност заедно</p>
+                <a href="/contact/" class="btn btn-light">Свържете се с нас</a>
+            </div>
+        </div>
+    </section>
+	{% include footer.html %}
+	</body>
+</html>

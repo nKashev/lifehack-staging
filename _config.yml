@@ -1,0 +1,16 @@
+# За чисти URLs, sitemap и minification
+permalink: /:basename/
+
+# Включване на специални файлове
+include:
+  - ai-plugin.json
+  - .well-known
+  - llms.txt
+  - robots.txt
+
+exclude:
+  - wordpress
+  - README.md
+
+sass:
+  style: compressed
