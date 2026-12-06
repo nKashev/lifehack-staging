@@ -14,10 +14,10 @@
                     <ul class="nav-menu">
                         <li><a href="{{ bp }}/" data-page="index"{% if u == "/" %} class="active"{% endif %}>{% if en %}Home{% else %}Начало{% endif %}</a></li>
                         <li><a href="{{ bp }}/about/" data-page="about"{% if u == "/about/" %} class="active"{% endif %}>{% if en %}About{% else %}За нас{% endif %}</a></li>
-                        <li><a href="{{ bp }}/services/" data-page="services"{% if u == "/services/" %} class="active"{% endif %}>{% if en %}Services{% else %}Услуги{% endif %}</a></li>
+                        <li><a href="{{ bp }}/services/" data-page="services"{% if u contains "/services/" %} class="active"{% endif %}>{% if en %}Services{% else %}Услуги{% endif %}</a></li>
                         <li><a href="{{ bp }}/contact/" data-page="contact"{% if u == "/contact/" %} class="active"{% endif %}>{% if en %}Contacts{% else %}Контакти{% endif %}</a></li>
                         <li class="lang-switch">
-                            <a href="{% if en %}{{ u }}{% else %}/en{{ u }}{% endif %}" id="lang-switch-link">
+                            <a href="{% if page.alt_url %}{{ page.alt_url }}{% elsif en %}{{ u }}{% else %}/en{{ u }}{% endif %}" id="lang-switch-link">
                                 <img src="{% if en %}/assets/images/flags/bg.svg{% else %}/assets/images/flags/gb.svg{% endif %}" alt="{% if en %}Български{% else %}English{% endif %}" class="flag-icon">
                                 <span>{% if en %}БГ{% else %}EN{% endif %}</span>
                             </a>

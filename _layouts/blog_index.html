@@ -1,0 +1,33 @@
+---
+---
+{% assign L = page.lang | default: 'bg' %}{% if L == 'en' %}{% assign months = 'January,February,March,April,May,June,July,August,September,October,November,December' | split: ',' %}{% else %}{% assign months = 'януари,февруари,март,април,май,юни,юли,август,септември,октомври,ноември,декември' | split: ',' %}{% endif %}<!DOCTYPE html>
+<html lang="{{ L }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+	{% include nav.html %}
+	<header class="page-header">
+		<div class="container">
+			<h1>{{ page.h1 }}</h1>
+			<p>{{ page.subtitle }}</p>
+		</div>
+	</header>
+
+	<section class="content-section">
+		<div class="container">
+			<div class="blog-grid">{% assign posts = site.posts | where: 'lang', L %}{% for post in posts %}{% assign mi = post.date | date: '%-m' | minus: 1 %}
+				<a class="blog-post" href="{{ post.url }}">
+					<div class="blog-image">{{ post.category_label }}</div>
+					<div class="blog-content">
+						<div class="blog-meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d' }} {{ months[mi] }} {{ post.date | date: '%Y' }}</time></div>
+						<h2 class="h3">{{ post.h1 }}</h2>
+						<p>{{ post.description }}</p>
+					</div>
+				</a>{% endfor %}
+			</div>
+		</div>
+	</section>
+	{% include footer.html %}
+</body>
+</html>

@@ -1,0 +1,53 @@
+{% assign site_url = 'https://lifehacksoftware.com' %}{% if page.lang == 'en' %}{% assign locale = 'en_US' %}{% else %}{% assign locale = 'bg_BG' %}{% endif %}{% assign og_image = page.image | default: '/assets/images/og-lifehacksoftware-seo-web.png' %}
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('consent', 'default', {
+			'ad_storage': 'denied',
+			'ad_user_data': 'denied',
+			'ad_personalization': 'denied',
+			'analytics_storage': 'denied',
+			'wait_for_update': 500
+		});
+	</script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-BQDQRJ6VB4"></script>
+	<script>
+		gtag('js', new Date());
+		gtag('config', 'G-BQDQRJ6VB4');
+	</script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>{{ page.title }}</title>
+	<meta name="description" content="{{ page.description }}">
+	{% if page.author_name %}<meta name="author" content="{{ page.author_name }}">{% endif %}
+
+	<!-- Canonical and hreflang -->
+	<link rel="canonical" href="{{ site_url }}{{ page.url }}">
+	{% if page.alt_url %}{% if page.lang == 'en' %}<link rel="alternate" hreflang="en" href="{{ site_url }}{{ page.url }}">
+	<link rel="alternate" hreflang="bg" href="{{ site_url }}{{ page.alt_url }}">
+	<link rel="alternate" hreflang="x-default" href="{{ site_url }}{{ page.alt_url }}">{% else %}<link rel="alternate" hreflang="bg" href="{{ site_url }}{{ page.url }}">
+	<link rel="alternate" hreflang="en" href="{{ site_url }}{{ page.alt_url }}">
+	<link rel="alternate" hreflang="x-default" href="{{ site_url }}{{ page.url }}">{% endif %}{% endif %}
+
+	<!-- Open Graph -->
+	<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+	<meta property="og:locale" content="{{ locale }}">
+	<meta property="og:url" content="{{ site_url }}{{ page.url }}">
+	<meta property="og:title" content="{{ page.og_title | default: page.title }}">
+	<meta property="og:description" content="{{ page.description }}">
+	<meta property="og:image" content="{{ site_url }}{{ og_image }}">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="{{ page.og_title | default: page.title }}">
+	<meta name="twitter:description" content="{{ page.description }}">
+	<meta name="twitter:image" content="{{ site_url }}{{ og_image }}">
+
+	<!-- CSS and favicon -->
+	<link rel="stylesheet" href="/assets/css/style.css">
+	<link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+
+	<!-- JS -->
+	<script src="/assets/js/nav.js" defer></script>
+	<script src="/assets/js/chat.js" defer></script>
+	<script src="/assets/js/main.js" defer></script>
+	<script src="{% if page.lang == 'en' %}/en{% endif %}/assets/js/footer.js" defer></script>

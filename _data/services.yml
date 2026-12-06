@@ -1,0 +1,21 @@
+- key: website
+  bg: { name: "Уеб дизайн и изработка на сайт", url: "/services/izrabotka-na-sait/", short: "Бързи сайтове и онлайн магазини, които се намират в Google и носят запитвания." }
+  en: { name: "Web design and website development", url: "/en/services/website-development/", short: "Fast websites and online stores that people find on Google and that bring leads." }
+- key: software
+  bg: { name: "Софтуерна разработка", url: "/services/softuerna-razrabotka/", short: "Системи за резервации, плъгини, интеграции и уеб приложения по поръчка." }
+  en: { name: "Software development", url: "/en/services/software-development/", short: "Booking systems, plugins, integrations and custom web applications." }
+- key: qa
+  bg: { name: "QA и тестване на софтуер", url: "/services/qa-testvane/", short: "Ръчно и автоматизирано тестване от QA инженер с международен опит." }
+  en: { name: "QA and software testing", url: "/en/services/qa-testing/", short: "Manual and automated testing by a QA engineer with international experience." }
+- key: seo
+  bg: { name: "SEO оптимизация", url: "/services/seo-optimizacia/", short: "Техническо SEO, съдържание и локално SEO, за да ви намират клиентите." }
+  en: { name: "SEO optimization", url: "/en/services/seo/", short: "Technical SEO, content and local SEO, so clients can find you." }
+- key: google-ads
+  bg: { name: "Google Ads реклама", url: "/services/google-ads/", short: "Реклама в Google точно когато клиентът търси, с правилно настроени конверсии." }
+  en: { name: "Google Ads", url: "/en/services/google-ads/", short: "Ads on Google exactly when clients search, with correct conversion tracking." }
+- key: meta
+  bg: { name: "META реклама", url: "/services/meta-reklama/", short: "Кампании във Facebook и Instagram, Meta Pixel и Conversions API." }
+  en: { name: "META advertising", url: "/en/services/meta-ads/", short: "Facebook and Instagram campaigns, Meta Pixel and Conversions API." }
+- key: tracking
+  bg: { name: "Проследяване и конверсии", url: "/services/prosledyavane-i-konversii/", short: "GA4, Google Tag Manager и Pixel, за да знаете коя реклама носи клиенти." }
+  en: { name: "Tracking and conversions", url: "/en/services/tracking-and-conversions/", short: "GA4, Google Tag Manager and Pixel, so you know which ad brings clients." }
