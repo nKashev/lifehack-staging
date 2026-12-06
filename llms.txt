@@ -18,7 +18,7 @@
 
 ## Company
 
-LifeHack Software is the software division of INV Evolutionary Reform Ltd (ИНВ Еволюционна Реформа ЕООД), Plovdiv, Bulgaria. Founder: Nikolay Kashev. The company also runs a reformer Pilates studio (Prima Pilates), an instructor academy (IM Reformer Academy) and Pilates equipment distribution. About page: https://lifehacksoftware.com/about/
+LifeHack Software is the software division of INV Evolutionary Reform Ltd (ИНВ Еволюционна Реформа ЕООД), Plovdiv, Bulgaria. Founder: Nikolay Kashev. The company also runs a reformer Pilates studio (IM Reformer Pilates), an instructor academy (IM Reformer Pilates Academy) and Pilates equipment distribution. About page: https://lifehacksoftware.com/about/
 
 ## Core Services
 

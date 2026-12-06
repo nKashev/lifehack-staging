@@ -1296,3 +1296,39 @@ a:focus-visible,
         grid-template-columns: repeat(2, 1fr);
     }
 }
+.about-trust {
+    max-width: 860px;
+    margin: 1rem auto 1rem;
+    text-align: center;
+}
+.about-trust p { color: var(--text-light); line-height: 1.7; }
+.about-trust-group { margin: 1.5rem 0; }
+.about-trust-label {
+    display: block;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-light);
+    margin-bottom: 0.75rem;
+}
+.about-trust-names {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+.about-trust-names span {
+    padding: 0.6rem 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--white);
+    font-weight: 600;
+    color: var(--text-dark);
+    box-shadow: var(--shadow);
+}
+.about-trust .about-trust-claim {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-top: 2rem;
+}
