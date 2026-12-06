@@ -15,6 +15,7 @@
                         <li><a href="{{ bp }}/" data-page="index"{% if u == "/" %} class="active"{% endif %}>{% if en %}Home{% else %}Начало{% endif %}</a></li>
                         <li><a href="{{ bp }}/about/" data-page="about"{% if u == "/about/" %} class="active"{% endif %}>{% if en %}About{% else %}За нас{% endif %}</a></li>
                         <li><a href="{{ bp }}/services/" data-page="services"{% if u contains "/services/" %} class="active"{% endif %}>{% if en %}Services{% else %}Услуги{% endif %}</a></li>
+                        <li><a href="{{ bp }}/blog/" data-page="blog"{% if u contains "/blog/" %} class="active"{% endif %}>{% if en %}Blog{% else %}Блог{% endif %}</a></li>
                         <li><a href="{{ bp }}/contact/" data-page="contact"{% if u == "/contact/" %} class="active"{% endif %}>{% if en %}Contacts{% else %}Контакти{% endif %}</a></li>
                         <li class="lang-switch">
                             <a href="{% if page.alt_url %}{{ page.alt_url }}{% elsif en %}{{ u }}{% else %}/en{{ u }}{% endif %}" id="lang-switch-link">

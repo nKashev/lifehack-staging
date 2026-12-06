@@ -54,6 +54,7 @@
                         <li><a href="${basePath}/" data-page="index">${translations.home}</a></li>
                         <li><a href="${basePath}/about/" data-page="about">${translations.about}</a></li>
                         <li><a href="${basePath}/services/" data-page="services">${translations.services}</a></li>
+                        <li><a href="${basePath}/blog/" data-page="blog">${translations.blog}</a></li>
                         <li><a href="${basePath}/contact/" data-page="contact">${translations.contact}</a></li>
                         <li class="lang-switch">
                             <a href="${translations.langLink}" id="lang-switch-link">
