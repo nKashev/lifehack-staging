@@ -2,7 +2,7 @@ import os
 from playwright.sync_api import sync_playwright
 
 pages = ['/', '/about/', '/services/', '/services/izrabotka-na-sait/', '/services/google-ads/',
-         '/blog/', '/blog/zashto-reklamite-pokazvat-0-konversii/', '/contact/',
+         '/blog/', '/blog/zashto-reklamite-pokazvat-0-konversii/', '/blog/wordpress-ili-statichen-sait/', '/blog/kak-da-vi-preporachva-chatgpt/', '/blog/cheklist-predi-puskane-na-sait/', '/contact/',
          '/en/', '/en/services/qa-testing/', '/en/blog/']
 os.makedirs('shots', exist_ok=True)
 with sync_playwright() as p:
