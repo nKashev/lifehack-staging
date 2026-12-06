@@ -1,0 +1,42 @@
+name: QA check (links and screenshots)
+
+# Builds the site, checks every internal link, anchor and image,
+# takes screenshots of key pages and pushes the report to the qa-report branch.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build with Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check links
+        run: |
+          sudo chown -R "$(id -u)" _site
+          python3 .github/scripts/check_links.py _site > link-report.txt || true
+          cat link-report.txt
+      - name: Screenshots
+        run: |
+          python3 -m pip install --quiet playwright
+          python3 -m playwright install --with-deps chromium > /dev/null
+          cd _site && (python3 -m http.server 8080 > /dev/null 2>&1 &) && cd ..
+          sleep 2
+          python3 .github/scripts/screenshots.py
+      - name: Push report
+        run: |
+          mkdir -p /tmp/report && cp link-report.txt /tmp/report/ && cp -r shots /tmp/report/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan qa-report
+          git rm -rf --quiet . && git clean -fdq
+          cp -r /tmp/report/* .
+          git add -A && git commit -q -m "QA report"
+          git push -f origin qa-report

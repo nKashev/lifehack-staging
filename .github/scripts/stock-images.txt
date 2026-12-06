@@ -1,0 +1,5 @@
+# id | output name (assets/images/blog/<name>.webp)
+yqaskj8lQBE | analytics-dashboard
+oYzjGQ7LCVE | laptop-code
+t64QNuifdN8 | ai-search-phone
+TB7aNN4blTQ | checklist
