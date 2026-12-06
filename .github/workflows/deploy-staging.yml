@@ -34,6 +34,8 @@ jobs:
           printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
           rm -f _site/sitemap.xml
           find _site -name '*.html' -exec sed -i 's#<head>#<head>\n<meta name="robots" content="noindex, nofollow">#' {} +
+          # Analytics still loads (fair speed tests) but with a fake ID, so staging visits do not count
+          grep -rl 'G-BQDQRJ6VB4' _site | xargs -r sed -i 's/G-BQDQRJ6VB4/G-STAGING000/g'
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
