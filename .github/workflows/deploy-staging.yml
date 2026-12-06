@@ -1,8 +1,6 @@
 name: Deploy staging
 
 on:
-  push:
-    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -36,6 +34,10 @@ jobs:
           find _site -name '*.html' -exec sed -i 's#<head>#<head>\n<meta name="robots" content="noindex, nofollow">#' {} +
           # Analytics still loads (fair speed tests) but with a fake ID, so staging visits do not count
           grep -rl 'G-BQDQRJ6VB4' _site | xargs -r sed -i 's/G-BQDQRJ6VB4/G-STAGING000/g'
+      # Cache busting: new version number on every deploy, so browsers never keep old CSS/JS
+      - name: Version CSS and JS
+        run: |
+          find _site -name '*.html' -exec sed -i -E 's#((src|href)="/(en/)?assets/(js|css)/[A-Za-z0-9_-]+\.(js|css))"#\1?v=${{ github.run_number }}"#g' {} +
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
