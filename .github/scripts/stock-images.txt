@@ -1,5 +1,5 @@
-# id | output name (assets/images/blog/<name>.webp)
-yqaskj8lQBE | analytics-dashboard
-oYzjGQ7LCVE | laptop-code
-t64QNuifdN8 | ai-search-phone
-TB7aNN4blTQ | checklist
+# images.unsplash.com photo id | output name (assets/images/blog/<name>.webp) | source page
+photo-1686061592689-312bbfb5c055 | analytics-dashboard | https://unsplash.com/photos/yqaskj8lQBE
+photo-1778146476147-5f8d4bd03c79 | laptop-code | https://unsplash.com/photos/oYzjGQ7LCVE
+photo-1746286721888-409b7ca336b4 | ai-search-phone | https://unsplash.com/photos/t64QNuifdN8
+photo-1768055104910-8c8d213835fb | checklist | https://unsplash.com/photos/TB7aNN4blTQ
