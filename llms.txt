@@ -16,6 +16,10 @@
 - Contact: office@lifehacksoftware.com
 - Last Updated: 2026-01-15
 
+## Company
+
+LifeHack Software is the software division of INV Evolutionary Reform Ltd (ИНВ Еволюционна Реформа ЕООД), Plovdiv, Bulgaria. Founder: Nikolay Kashev. The company also runs a reformer Pilates studio (Prima Pilates), an instructor academy (IM Reformer Academy) and Pilates equipment distribution. About page: https://lifehacksoftware.com/about/
+
 ## Core Services
 
 1. **Website Development**
@@ -31,9 +35,9 @@
    - Content optimization
 
 3. **Digital Marketing**
-   - META (Facebook/Instagram) advertising
-   - Google Ads campaigns
-   - Social media marketing
+   - META (Facebook/Instagram) advertising, Meta Pixel and Conversions API
+   - Google Ads campaigns with conversion tracking (GA4, Enhanced Conversions, Consent Mode v2)
+   - Tracking and conversions setup: GA4, Google Tag Manager, Meta Pixel, GDPR consent
    - Campaign analytics
 
 4. **Software Development**
