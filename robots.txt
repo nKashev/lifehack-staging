@@ -8,13 +8,9 @@ Allow: /
 Disallow: /404.html
 Disallow: /404
 
-# Block pages under development
-Disallow: /blog/
-Disallow: /blog.html
+# Block pages under development (portfolio)
 Disallow: /portfolio/
 Disallow: /portfolio.html
-Disallow: /en/blog/
-Disallow: /en/blog.html
 Disallow: /en/portfolio/
 Disallow: /en/portfolio.html
 
@@ -37,7 +33,6 @@ Crawl-delay: 1
 # Specific bot instructions
 User-agent: Googlebot
 Allow: /
-Disallow: /blog/
 Disallow: /portfolio/
 
 User-agent: Googlebot-Image
@@ -45,7 +40,6 @@ Allow: /assets/images/
 
 User-agent: bingbot
 Allow: /
-Disallow: /blog/
 Disallow: /portfolio/
 
 # Block bad bots (optional)
