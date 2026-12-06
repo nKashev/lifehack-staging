@@ -18,16 +18,20 @@ jobs:
           python3 -m pip install --quiet pillow
           mkdir -p assets/images/blog
           python3 - <<'PY'
-          import urllib.request, io
+          import urllib.request, io, re
           from PIL import Image
           for line in open('.github/scripts/stock-images.txt'):
               line = line.strip()
               if not line or line.startswith('#'):
                   continue
               pid, name = [x.strip() for x in line.split('|')]
-              url = f'https://unsplash.com/photos/{pid}/download?force=true&w=2000'
-              req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-              data = urllib.request.urlopen(req, timeout=60).read()
+              ua = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36'}
+              page = urllib.request.urlopen(urllib.request.Request(f'https://unsplash.com/photos/{pid}', headers=ua), timeout=60).read().decode('utf-8', 'ignore')
+              m = re.search(r'https://images\.unsplash\.com/photo-[A-Za-z0-9_-]+', page)
+              if not m:
+                  print('no image url for', pid); continue
+              url = m.group(0) + '?w=2000&q=85&fm=jpg'
+              data = urllib.request.urlopen(urllib.request.Request(url, headers=ua), timeout=60).read()
               im = Image.open(io.BytesIO(data)).convert('RGB')
               # 16:9 crop from the center
               w, h = im.size
