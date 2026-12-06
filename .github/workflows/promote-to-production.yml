@@ -1,0 +1,79 @@
+name: Promote to production
+
+# 1. Runs the E2E tests (nKashev/lifehack-e2e-tests) against staging
+# 2. Waits for approval (environment "production")
+# 3. Copies the site to nKashev/livehacksoftware.com and deploys it
+# 4. Runs the E2E tests against production
+#
+# Needs (one-time setup):
+#   - secret PROD_REPO_TOKEN: fine-grained token for nKashev/livehacksoftware.com
+#     with "Contents: Read and write" and "Actions: Read and write"
+#   - environment "production" with you as required reviewer
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: promote-to-production
+  cancel-in-progress: false
+
+jobs:
+  test-staging:
+    name: E2E on staging
+    uses: nKashev/lifehack-e2e-tests/.github/workflows/e2e.yml@main
+    with:
+      target: staging
+
+  promote:
+    name: Copy to production and deploy
+    needs: test-staging
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: staging
+      - uses: actions/checkout@v4
+        with:
+          repository: nKashev/livehacksoftware.com
+          token: ${{ secrets.PROD_REPO_TOKEN }}
+          path: prod
+      - name: Sync files (keep CNAME and .github of production)
+        run: |
+          rsync -a --delete \
+            --exclude '.git' --exclude '.github' --exclude 'CNAME' \
+            staging/ prod/
+      - name: Commit and push
+        working-directory: prod
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to promote."
+          else
+            git commit -m "Promote staging ${GITHUB_SHA::7} to production"
+            git push
+          fi
+      - name: Deploy production and wait
+        env:
+          GH_TOKEN: ${{ secrets.PROD_REPO_TOKEN }}
+        run: |
+          gh workflow run jekyll-gh-pages.yml -R nKashev/livehacksoftware.com --ref main
+          sleep 15
+          id=$(gh run list -R nKashev/livehacksoftware.com -w jekyll-gh-pages.yml -L 1 --json databaseId -q '.[0].databaseId')
+          gh run watch "$id" -R nKashev/livehacksoftware.com --exit-status
+          # Give the CDN a moment
+          sleep 60
+
+  test-prod:
+    name: E2E on production
+    needs: promote
+    uses: nKashev/lifehack-e2e-tests/.github/workflows/e2e.yml@main
+    with:
+      target: prod
