@@ -56,3 +56,7 @@ The LifeHack Software website has **100/100 for SEO** and a full score for agent
 3. **Execution.** We fix technical issues and optimize the pages.
 4. **Content.** We create or improve pages and articles for the important keywords.
 5. **Report and growth.** We track rankings and traffic and adjust the plan every month.
+
+## Further reading
+
+- [How to get recommended by ChatGPT and Google AI: 8 steps](/en/blog/how-to-get-recommended-by-chatgpt/)

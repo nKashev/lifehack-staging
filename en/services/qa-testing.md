@@ -57,3 +57,7 @@ QA (Quality Assurance) is our main expertise. The founder of LifeHack Software i
 ## QA in every project we build
 
 Testing is not a service only for others. Every website and system we build at LifeHack Software goes through the same check before it reaches you. So our clients get fewer surprises and cheaper maintenance.
+
+## Further reading
+
+- [Website launch checklist: 25 checks from a QA engineer](/en/blog/website-launch-checklist/)

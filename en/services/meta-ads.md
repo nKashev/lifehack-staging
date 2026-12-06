@@ -59,3 +59,7 @@ We come from QA, so we check every event in Meta Events Manager before we spend 
 ## Experience from our own business
 
 We also run ads for our own reformer Pilates businesses. We pay for ads with our own money, so we know how much a wrong setup costs and how important tracking is.
+
+## Further reading
+
+- [Why Google Ads and Facebook show 0 conversions: 7 reasons](/en/blog/why-your-ads-show-zero-conversions/)

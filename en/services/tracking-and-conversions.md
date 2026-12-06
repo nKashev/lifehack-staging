@@ -67,3 +67,7 @@ Our founder is a QA and Full-Stack Test Engineer with experience in internationa
 3. **Setup.** Tags, banner and connections to the ad platforms.
 4. **Testing.** We check every event end to end.
 5. **Handover.** You get a description of what is tracked and where to see it.
+
+## Further reading
+
+- [Why Google Ads and Facebook show 0 conversions: 7 reasons](/en/blog/why-your-ads-show-zero-conversions/)

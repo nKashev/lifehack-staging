@@ -18,7 +18,7 @@
 		<div class="container">
 			<div class="blog-grid">{% assign posts = site.posts | where: 'lang', L %}{% for post in posts %}{% assign mi = post.date | date: '%-m' | minus: 1 %}
 				<a class="blog-post" href="{{ post.url }}">
-					<div class="blog-image">{{ post.category_label }}</div>
+					{% if post.image %}<img class="blog-card-img" src="{{ post.image | replace: '.webp', '-640.webp' }}" alt="{{ post.image_alt }}" width="640" height="360" loading="lazy">{% else %}<div class="blog-image">{{ post.category_label }}</div>{% endif %}
 					<div class="blog-content">
 						<div class="blog-meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d' }} {{ months[mi] }} {{ post.date | date: '%Y' }}</time></div>
 						<h2 class="h3">{{ post.h1 }}</h2>

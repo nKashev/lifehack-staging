@@ -64,3 +64,8 @@ Our founder is a QA and Full-Stack Test Engineer with experience in internationa
 Our own website has **100/100 for SEO in Google PageSpeed**. We use the same standard for our clients.
 
 We work with clients from Plovdiv, Sofia, all of Bulgaria and the European Union. Meetings can be in person in Plovdiv or online.
+
+## Further reading
+
+- [WordPress or a static website: which is better for a small business](/en/blog/wordpress-or-static-website/)
+- [Website launch checklist: 25 checks from a QA engineer](/en/blog/website-launch-checklist/)
