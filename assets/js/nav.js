@@ -85,8 +85,11 @@
             const linkHref = link.getAttribute('href').replace(/\/$/, '');
             link.classList.remove('active');
             
-            if (currentPath === linkHref || 
-                (currentPath === basePath && link.getAttribute('data-page') === 'index')) {
+            const isHome = link.getAttribute('data-page') === 'index';
+            // Exact page, or a sub page of the section (blog articles, service pages)
+            if (currentPath === linkHref ||
+                (!isHome && linkHref && currentPath.startsWith(linkHref + '/')) ||
+                (currentPath === basePath && isHome)) {
                 link.classList.add('active');
             }
         });
