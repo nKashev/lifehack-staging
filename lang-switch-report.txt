@@ -1,0 +1,13 @@
+OK w=1366 /blog/zashto-reklamite-pokazvat-0-konversii/ href=/en/blog/why-your-ads-show-zero-conversions/ -> /en/blog/why-your-ads-show-zero-conversions/ heading '4. Cookie банерът блокира всич' -> '4. The cookie banner blocks ev' at 89px
+OK w=1366 /en/blog/website-launch-checklist/ href=/blog/cheklist-predi-puskane-na-sait/ -> /blog/cheklist-predi-puskane-na-sait/ heading 'Tracking and GDPR' -> 'Проследяване и GDPR' at 90px
+OK w=1366 /services/google-ads/ href=/en/services/google-ads/ -> /en/services/google-ads/ heading 'Как работим' -> 'How we work' at 90px
+OK w=1366 /blog/ href=/en/blog/ -> /en/blog/
+OK w=1366 /privacy/ href=/en/privacy/ -> /en/privacy/
+OK w=1366 /contact/ href=/en/contact/ -> /en/contact/
+OK w=390 /blog/zashto-reklamite-pokazvat-0-konversii/ href=/en/blog/why-your-ads-show-zero-conversions/ -> /en/blog/why-your-ads-show-zero-conversions/ heading '4. Cookie банерът блокира всич' -> '4. The cookie banner blocks ev' at 89px
+OK w=390 /en/blog/website-launch-checklist/ href=/blog/cheklist-predi-puskane-na-sait/ -> /blog/cheklist-predi-puskane-na-sait/ heading 'Tracking and GDPR' -> 'Проследяване и GDPR' at 89px
+OK w=390 /services/google-ads/ href=/en/services/google-ads/ -> /en/services/google-ads/ heading 'Как работим' -> 'How we work' at 90px
+OK w=390 /blog/ href=/en/blog/ -> /en/blog/
+OK w=390 /privacy/ href=/en/privacy/ -> /en/privacy/
+OK w=390 /contact/ href=/en/contact/ -> /en/contact/
+ALL OK
