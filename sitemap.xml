@@ -1,3 +1,7 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="//lifehacksoftware.com/assets/css/main-sitemap.xsl"?> 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -123,4 +127,48 @@
     <xhtml:link rel="alternate" hreflang="bg" href="https://lifehacksoftware.com/terms/" />
   </url>
 
+  <!-- Service pages (generated) -->
+{% for s in site.data.services %}  <url>
+    <loc>https://lifehacksoftware.com{{ s.bg.url }}</loc>
+    <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://lifehacksoftware.com{{ s.bg.url }}" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lifehacksoftware.com{{ s.en.url }}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lifehacksoftware.com{{ s.bg.url }}" />
+  </url>
+  <url>
+    <loc>https://lifehacksoftware.com{{ s.en.url }}</loc>
+    <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lifehacksoftware.com{{ s.en.url }}" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://lifehacksoftware.com{{ s.bg.url }}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lifehacksoftware.com{{ s.bg.url }}" />
+  </url>
+{% endfor %}
+  <!-- Blog (generated) -->
+  <url>
+    <loc>https://lifehacksoftware.com/blog/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.60</priority>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://lifehacksoftware.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lifehacksoftware.com/en/blog/" />
+  </url>
+  <url>
+    <loc>https://lifehacksoftware.com/en/blog/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.50</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lifehacksoftware.com/en/blog/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://lifehacksoftware.com/blog/" />
+  </url>
+{% for post in site.posts %}  <url>
+    <loc>https://lifehacksoftware.com{{ post.url }}</loc>
+    <lastmod>{{ post.last_modified_at | default: post.date | date: '%Y-%m-%d' }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.60</priority>{% if post.alt_url %}
+    <xhtml:link rel="alternate" hreflang="{{ post.lang }}" href="https://lifehacksoftware.com{{ post.url }}" />
+    <xhtml:link rel="alternate" hreflang="{% if post.lang == 'en' %}bg{% else %}en{% endif %}" href="https://lifehacksoftware.com{{ post.alt_url }}" />{% endif %}
+  </url>
+{% endfor %}
 </urlset>

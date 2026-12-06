@@ -13,20 +13,28 @@ Primary language is Bulgarian; every page has an English version under /en/. Con
 
 ## Services
 
-- [Уеб дизайн и изработка на сайт](https://lifehacksoftware.com/services/): Fast websites and online stores, built for SEO and conversions
-- [Софтуерна разработка](https://lifehacksoftware.com/services/#software): Web applications, booking systems, plugins, integrations and APIs
-- [QA и тестване](https://lifehacksoftware.com/services/#qa): Manual, automated, performance, security and regression testing, UAT
-- [SEO оптимизация](https://lifehacksoftware.com/services/#seo): Technical SEO audit, keyword research, on-page and local SEO
-- [Google Ads реклама](https://lifehacksoftware.com/services/#google-ads): Search, Performance Max and remarketing campaigns with GA4 conversions, Enhanced Conversions and Consent Mode v2
-- [META реклама](https://lifehacksoftware.com/services/#meta): Facebook and Instagram campaigns, Meta Pixel and Conversions API
-- [Проследяване и конверсии](https://lifehacksoftware.com/services/#tracking): GA4, Google Tag Manager, Meta Pixel, GDPR cookie consent and tracking audits
+- [Уеб дизайн и изработка на сайт](https://lifehacksoftware.com/services/izrabotka-na-sait/): Fast websites and online stores, built for SEO and conversions
+- [Софтуерна разработка](https://lifehacksoftware.com/services/softuerna-razrabotka/): Web applications, booking systems, plugins, integrations and APIs
+- [QA и тестване](https://lifehacksoftware.com/services/qa-testvane/): Manual, automated, performance, security and regression testing, UAT
+- [SEO оптимизация](https://lifehacksoftware.com/services/seo-optimizacia/): Technical SEO audit, keyword research, on-page and local SEO
+- [Google Ads реклама](https://lifehacksoftware.com/services/google-ads/): Search, Performance Max and remarketing campaigns with GA4 conversions, Enhanced Conversions and Consent Mode v2
+- [META реклама](https://lifehacksoftware.com/services/meta-reklama/): Facebook and Instagram campaigns, Meta Pixel and Conversions API
+- [Проследяване и конверсии](https://lifehacksoftware.com/services/prosledyavane-i-konversii/): GA4, Google Tag Manager, Meta Pixel, GDPR cookie consent and tracking audits
+
+## Blog
+
+- [Блог](https://lifehacksoftware.com/blog/): Practical articles about websites, SEO, ads and software
+- [Защо Google Ads и Facebook показват 0 конверсии](https://lifehacksoftware.com/blog/zashto-reklamite-pokazvat-0-konversii/): 7 common reasons for missing conversions and how to fix them
 
 ## English
+
 
 - [Home](https://lifehacksoftware.com/en/): English homepage
 - [About us](https://lifehacksoftware.com/en/about/): Company and founder
 - [Services](https://lifehacksoftware.com/en/services/): All services in English
 - [Contact](https://lifehacksoftware.com/en/contact/): Contact form in English
+- [Website development](https://lifehacksoftware.com/en/services/website-development/), [Software development](https://lifehacksoftware.com/en/services/software-development/), [QA testing](https://lifehacksoftware.com/en/services/qa-testing/), [SEO](https://lifehacksoftware.com/en/services/seo/), [Google Ads](https://lifehacksoftware.com/en/services/google-ads/), [META ads](https://lifehacksoftware.com/en/services/meta-ads/), [Tracking and conversions](https://lifehacksoftware.com/en/services/tracking-and-conversions/): Service pages in English
+- [Blog](https://lifehacksoftware.com/en/blog/): Articles in English
 
 ## Optional
 
