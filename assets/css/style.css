@@ -1083,7 +1083,7 @@ a:focus-visible,
 }
 
 /* Cookies banner */
-.cookie-banner {
+.lh-notice {
     position: fixed;
     bottom: 20px;
     left: 50%;
@@ -1101,7 +1101,7 @@ a:focus-visible,
     transition: var(--transition);
 }
 
-.cookie-content {
+.lh-notice-content {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -1109,18 +1109,18 @@ a:focus-visible,
     flex-wrap: wrap;
 }
 
-.cookie-text {
+.lh-notice-text {
     flex: 1;
     font-size: 14px;
     color: var(--text-light);
 }
 
-.cookie-actions {
+.lh-notice-actions {
     display: flex;
     gap: 10px;
 }
 
-.cookie-btn {
+.lh-notice-btn {
     padding: 8px 14px;
     border-radius: 6px;
     border: none;
@@ -1129,22 +1129,45 @@ a:focus-visible,
     transition: var(--transition);
 }
 
-.cookie-btn.accept {
+.lh-notice-btn.accept {
     background: var(--primary);
     color: var(--white);
 }
 
-.cookie-btn.accept:hover {
+.lh-notice-btn.accept:hover {
     box-shadow: var(--shadow-hover);
 }
 
-.cookie-btn.reject {
+.lh-notice-btn.reject {
     background: var(--light-gray);
     color: var(--text-dark);
 }
 
-.cookie-btn.reject:hover {
+.lh-notice-btn.reject:hover {
     background: var(--border);
+}
+
+@media (max-width: 600px) {
+    .lh-notice {
+        bottom: 12px;
+        width: calc(100% - 24px);
+        padding: 14px 16px;
+    }
+
+    .lh-notice-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .lh-notice-actions {
+        width: 100%;
+    }
+
+    .lh-notice-btn {
+        flex: 1;
+        padding: 10px 14px;
+    }
 }
 
 /* Inline SVG icons (replaced Font Awesome) */

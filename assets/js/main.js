@@ -143,41 +143,48 @@
     }
 
     // Cookie Consent
+    // Neutral ids/classes (no "cookie"/"consent") so Brave Shields and
+    // cookie-notice filter lists do not hide the banner.
     function initCookieConsent() {
-    const banner = document.getElementById('cookie-banner');
-    if (!banner) {
-        console.warn('Cookie banner element not found!');
-        return;
-    }
-
-    const consent = localStorage.getItem('cookie_consent');
-    if (!consent) {
-        banner.style.display = 'block';
-    }
-
-    function applyConsent(type) {
-        if (type === 'granted') {
-            gtag('consent', 'update', {
-                'ad_storage': 'granted',
-                'ad_user_data': 'granted',
-                'ad_personalization': 'granted',
-                'analytics_storage': 'granted'
-            });
+        const banner = document.getElementById('lh-notice');
+        if (!banner) {
+            return;
         }
+
+        function getConsent() {
+            try { return localStorage.getItem('cookie_consent'); } catch (e) { return null; }
+        }
+        function setConsent(value) {
+            try { localStorage.setItem('cookie_consent', value); } catch (e) { /* storage blocked */ }
+        }
+
+        function applyConsent(type) {
+            if (type === 'granted' && typeof window.gtag === 'function') {
+                window.gtag('consent', 'update', {
+                    'ad_storage': 'granted',
+                    'ad_user_data': 'granted',
+                    'ad_personalization': 'granted',
+                    'analytics_storage': 'granted'
+                });
+            }
+        }
+
+        if (!getConsent()) {
+            banner.style.display = 'block';
+        }
+
+        window.acceptCookies = function () {
+            setConsent('granted');
+            applyConsent('granted');
+            banner.style.display = 'none';
+        };
+
+        window.rejectCookies = function () {
+            setConsent('denied');
+            banner.style.display = 'none';
+        };
     }
 
-    window.acceptCookies = function () {
-        localStorage.setItem('cookie_consent', 'granted');
-        applyConsent('granted');
-        banner.style.display = 'none';
-    };
-
-    window.rejectCookies = function () {
-        localStorage.setItem('cookie_consent', 'denied');
-        banner.style.display = 'none';
-    };
-}
-    
     // Initialize all functions when DOM is ready
     function init() {
         initMobileMenu();
