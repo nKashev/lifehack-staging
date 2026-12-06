@@ -53,7 +53,7 @@
     
     			<div class="cookie-text">
       				Използваме бисквитки за анализ и подобряване на услугата.
-      				<a href="/privacy-policy" style="color: var(--primary);">Научи повече</a>
+      				<a href="/privacy/" style="color: var(--primary);">Научи повече</a>
     			</div>
 
     			<div class="cookie-actions">
