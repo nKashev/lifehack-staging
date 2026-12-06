@@ -177,7 +177,7 @@
             <!-- Chat Button 1 -->
             <div class="chat-button" id="chat-button-1" style="background-color: white; border: 1px solid #000;">
                 <a href="tel:+359899807751" target="_blank">
-					<svg class="lh-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;vertical-align:middle"><path fill="#000" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+					<svg class="lh-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:28px;height:28px;vertical-align:middle"><path fill="#000" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
             	</a>
                 <div class="chat-label">Телефон</div>
             </div>
