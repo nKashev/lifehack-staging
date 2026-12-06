@@ -30,9 +30,10 @@ jobs:
           cd _site && (python3 -m http.server 8080 > /dev/null 2>&1 &) && cd ..
           sleep 2
           python3 .github/scripts/screenshots.py
+          python3 .github/scripts/lang_switch_test.py | tee lang-switch-report.txt
       - name: Push report
         run: |
-          mkdir -p /tmp/report && cp link-report.txt /tmp/report/ && cp -r shots /tmp/report/
+          mkdir -p /tmp/report && cp link-report.txt lang-switch-report.txt /tmp/report/ && cp -r shots /tmp/report/
           git config user.name "github-actions[bot]"
           git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan qa-report
