@@ -69,3 +69,4 @@ We work with clients from Plovdiv, Sofia, all of Bulgaria and the European Union
 
 - [WordPress or a static website: which is better for a small business](/en/blog/wordpress-or-static-website/)
 - [Website launch checklist: 25 checks from a QA engineer](/en/blog/website-launch-checklist/)
+- [Affordable online store with Econt delivery: the Lite store for small businesses](/en/blog/affordable-online-store-with-econt/)

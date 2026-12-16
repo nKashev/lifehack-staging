@@ -28,6 +28,7 @@ Primary language is Bulgarian; every page has an English version under /en/. Con
 - [WordPress или статичен сайт](https://lifehacksoftware.com/blog/wordpress-ili-statichen-sait/): Honest comparison for small businesses
 - [Как да ви препоръчват ChatGPT и Google AI](https://lifehacksoftware.com/blog/kak-da-vi-preporachva-chatgpt/): 8 steps for SEO in AI search (GEO)
 - [Чеклист преди пускане на сайт](https://lifehacksoftware.com/blog/cheklist-predi-puskane-na-sait/): 25 checks from a QA engineer
+- [Евтин онлайн магазин с доставка с Еконт](https://lifehacksoftware.com/blog/evtin-onlain-magazin-s-ekont/): The Lite store for small businesses selling on social media
 
 ## English
 

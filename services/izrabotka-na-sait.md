@@ -68,3 +68,4 @@ faq:
 
 - [WordPress или статичен сайт: кое е по-добро за малкия бизнес](/blog/wordpress-ili-statichen-sait/)
 - [Чеклист преди пускане на сайт: 25 проверки от QA инженер](/blog/cheklist-predi-puskane-na-sait/)
+- [Евтин онлайн магазин с доставка с Еконт: Lite магазинът за малък бизнес](/blog/evtin-onlain-magazin-s-ekont/)
